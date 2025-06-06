@@ -1,4 +1,8 @@
-# Dynamic Database Connections with Django
+# Support Panel Backend
+
+Repository: https://git.zaraamad.ir/SinaSQP/zaraamad-support-panel-be.git
+
+## Dynamic Database Connections with Django
 
 This project demonstrates how to dynamically manage database connections for multiple cities using Django.
 
