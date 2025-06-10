@@ -1,0 +1,19 @@
+Django>=5.2.2
+
+# Django REST Framework
+ djangorestframework
+
+# PostgreSQL support (uncomment if using PostgreSQL)
+# psycopg2
+
+# MySQL support (uncomment if using MySQL)
+# mysqlclient
+
+# Microsoft SQL Server support (for city databases)
+django-mssql-backend
+
+# Jalali date support
+jdatetime
+django-jalali
+
+# Other dependencies
